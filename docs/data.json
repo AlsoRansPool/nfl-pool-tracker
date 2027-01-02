@@ -1,0 +1,2152 @@
+{
+ "generated": "2027-01-02T06:16:26-07:00",
+ "season": 2026,
+ "label": "During Week 17",
+ "phase": "regular",
+ "team_names": {
+  "ATL": {
+   "name": "Atlanta Falcons",
+   "short": "Falcons"
+  },
+  "BAL": {
+   "name": "Baltimore Ravens",
+   "short": "Ravens"
+  },
+  "CHI": {
+   "name": "Chicago Bears",
+   "short": "Bears"
+  },
+  "CIN": {
+   "name": "Cincinnati Bengals",
+   "short": "Bengals"
+  },
+  "CLE": {
+   "name": "Cleveland Browns",
+   "short": "Browns"
+  },
+  "DAL": {
+   "name": "Dallas Cowboys",
+   "short": "Cowboys"
+  },
+  "DET": {
+   "name": "Detroit Lions",
+   "short": "Lions"
+  },
+  "IND": {
+   "name": "Indianapolis Colts",
+   "short": "Colts"
+  },
+  "KC": {
+   "name": "Kansas City Chiefs",
+   "short": "Chiefs"
+  },
+  "LAC": {
+   "name": "Los Angeles Chargers",
+   "short": "Chargers"
+  },
+  "MIN": {
+   "name": "Minnesota Vikings",
+   "short": "Vikings"
+  },
+  "NO": {
+   "name": "New Orleans Saints",
+   "short": "Saints"
+  },
+  "NYG": {
+   "name": "New York Giants",
+   "short": "Giants"
+  },
+  "PIT": {
+   "name": "Pittsburgh Steelers",
+   "short": "Steelers"
+  },
+  "TB": {
+   "name": "Tampa Bay Buccaneers",
+   "short": "Buccaneers"
+  },
+  "WSH": {
+   "name": "Washington Commanders",
+   "short": "Commanders"
+  }
+ },
+ "next_update": "2027-01-03T01:00Z",
+ "stake": 20,
+ "escalator": 200,
+ "odds_source": "DraftKings odds via ESPN, fetched Jan 2",
+ "model_fit": 0.028122072032762367,
+ "players": [
+  "Rob",
+  "Andy",
+  "Darren",
+  "Steve"
+ ],
+ "lists": {
+  "Rob": [
+   "BAL",
+   "DET",
+   "KC",
+   "CIN",
+   "DAL",
+   "TB",
+   "MIN"
+  ],
+  "Andy": [
+   "DET",
+   "BAL",
+   "KC",
+   "CIN",
+   "IND",
+   "MIN",
+   "DAL",
+   "NYG",
+   "TB",
+   "WSH"
+  ],
+  "Darren": [
+   "BAL",
+   "DET",
+   "CIN"
+  ],
+  "Steve": [
+   "KC",
+   "TB",
+   "NO",
+   "ATL",
+   "CIN",
+   "CLE"
+  ]
+ },
+ "pairings": [
+  {
+   "id": "Rob-Andy",
+   "a": "Rob",
+   "b": "Andy",
+   "team_a": "BAL",
+   "team_b": "DET",
+   "decided_at_pick": 1,
+   "p_a": 0.0,
+   "p_b": 1.0,
+   "p_push": 0.0,
+   "ev_a": -29.477,
+   "ev_base_a": -18.947,
+   "ev_escalator_a": -10.53,
+   "p_esc_a": 0.0,
+   "p_esc_b": 0.0527,
+   "status": "decided_b",
+   "escalator_alive": true,
+   "delta_p_a": 0.0,
+   "delta_ev_a": -0.35,
+   "note": "Ravens 5-10-1, Lions 12-3"
+  },
+  {
+   "id": "Rob-Darren",
+   "a": "Rob",
+   "b": "Darren",
+   "team_a": "KC",
+   "team_b": "CIN",
+   "decided_at_pick": 3,
+   "p_a": 0.4551,
+   "p_b": 0.5448,
+   "p_push": 0.0,
+   "ev_a": 0.735,
+   "ev_base_a": -2.075,
+   "ev_escalator_a": 2.81,
+   "p_esc_a": 0.0722,
+   "p_esc_b": 0.0581,
+   "status": "live",
+   "escalator_alive": true,
+   "delta_p_a": -0.0469,
+   "delta_ev_a": -3.08,
+   "note": "Chiefs 10-5, Bengals 11-5"
+  },
+  {
+   "id": "Rob-Steve",
+   "a": "Rob",
+   "b": "Steve",
+   "team_a": "BAL",
+   "team_b": "KC",
+   "decided_at_pick": 1,
+   "p_a": 0.0,
+   "p_b": 1.0,
+   "p_push": 0.0,
+   "ev_a": -32.9915,
+   "ev_base_a": -18.5565,
+   "ev_escalator_a": -14.435,
+   "p_esc_a": 0.0,
+   "p_esc_b": 0.0722,
+   "status": "decided_b",
+   "escalator_alive": true,
+   "delta_p_a": 0.0,
+   "delta_ev_a": -0.0,
+   "note": "Ravens 5-10-1, Chiefs 10-5"
+  },
+  {
+   "id": "Andy-Darren",
+   "a": "Andy",
+   "b": "Darren",
+   "team_a": "DET",
+   "team_b": "BAL",
+   "decided_at_pick": 1,
+   "p_a": 1.0,
+   "p_b": 0.0,
+   "p_push": 0.0,
+   "ev_a": 29.477,
+   "ev_base_a": 18.947,
+   "ev_escalator_a": 10.53,
+   "p_esc_a": 0.0527,
+   "p_esc_b": 0.0,
+   "status": "decided_a",
+   "escalator_alive": true,
+   "delta_p_a": 0.0,
+   "delta_ev_a": 0.35,
+   "note": "Lions 12-3, Ravens 5-10-1"
+  },
+  {
+   "id": "Andy-Steve",
+   "a": "Andy",
+   "b": "Steve",
+   "team_a": "DET",
+   "team_b": "KC",
+   "decided_at_pick": 1,
+   "p_a": 0.6523,
+   "p_b": 0.3477,
+   "p_push": 0.0,
+   "ev_a": 2.5795,
+   "ev_base_a": 6.4845,
+   "ev_escalator_a": -3.905,
+   "p_esc_a": 0.0527,
+   "p_esc_b": 0.0722,
+   "status": "live",
+   "escalator_alive": true,
+   "delta_p_a": 0.0081,
+   "delta_ev_a": 0.67,
+   "note": "Lions 12-3, Chiefs 10-5"
+  },
+  {
+   "id": "Darren-Steve",
+   "a": "Darren",
+   "b": "Steve",
+   "team_a": "BAL",
+   "team_b": "KC",
+   "decided_at_pick": 1,
+   "p_a": 0.0,
+   "p_b": 1.0,
+   "p_push": 0.0,
+   "ev_a": -32.9915,
+   "ev_base_a": -18.5565,
+   "ev_escalator_a": -14.435,
+   "p_esc_a": 0.0,
+   "p_esc_b": 0.0722,
+   "status": "decided_b",
+   "escalator_alive": true,
+   "delta_p_a": 0.0,
+   "delta_ev_a": -0.0,
+   "note": "Ravens 5-10-1, Chiefs 10-5"
+  }
+ ],
+ "people": {
+  "Rob": {
+   "ev": -61.7335,
+   "ev_base": -39.5785,
+   "ev_escalator": -22.155,
+   "p_up": 0.0,
+   "p_down": 1.0,
+   "p_even": 0.0,
+   "p10": -200.0,
+   "p50": -60.0,
+   "p90": -20.0,
+   "best": -20.0,
+   "worst": -240.0,
+   "p_any_escalator_win": 0.0722,
+   "p_any_escalator_loss": 0.183,
+   "p_full_escalator": 0.0,
+   "dist": [
+    {
+     "x": -240.0,
+     "p": 0.08702
+    },
+    {
+     "x": -200.0,
+     "p": 0.02375
+    },
+    {
+     "x": -60.0,
+     "p": 0.45782
+    },
+    {
+     "x": -20.0,
+     "p": 0.4314
+    }
+   ],
+   "delta_ev": -3.43
+  },
+  "Andy": {
+   "ev": 61.5335,
+   "ev_base": 44.3785,
+   "ev_escalator": 17.155,
+   "p_up": 0.9278,
+   "p_down": 0.0722,
+   "p_even": 0.0,
+   "p10": 20.0,
+   "p50": 60.0,
+   "p90": 60.0,
+   "best": 600.0,
+   "worst": -160.0,
+   "p_any_escalator_win": 0.0527,
+   "p_any_escalator_loss": 0.0722,
+   "p_full_escalator": 0.0527,
+   "dist": [
+    {
+     "x": -160.0,
+     "p": 0.07218
+    },
+    {
+     "x": 20.0,
+     "p": 0.27548
+    },
+    {
+     "x": 60.0,
+     "p": 0.5997
+    },
+    {
+     "x": 600.0,
+     "p": 0.05265
+    }
+   ],
+   "delta_ev": 1.37
+  },
+  "Darren": {
+   "ev": -63.2035,
+   "ev_base": -35.4285,
+   "ev_escalator": -27.775,
+   "p_up": 0.0581,
+   "p_down": 0.9419,
+   "p_even": 0.0,
+   "p10": -200.0,
+   "p50": -20.0,
+   "p90": -20.0,
+   "best": 160.0,
+   "worst": -420.0,
+   "p_any_escalator_win": 0.0581,
+   "p_any_escalator_loss": 0.1248,
+   "p_full_escalator": 0.0,
+   "dist": [
+    {
+     "x": -420.0,
+     "p": 0.07218
+    },
+    {
+     "x": -240.0,
+     "p": 0.02375
+    },
+    {
+     "x": -200.0,
+     "p": 0.0289
+    },
+    {
+     "x": -60.0,
+     "p": 0.35922
+    },
+    {
+     "x": -20.0,
+     "p": 0.45782
+    },
+    {
+     "x": 160.0,
+     "p": 0.05812
+    }
+   ],
+   "delta_ev": 2.73
+  },
+  "Steve": {
+   "ev": 63.4035,
+   "ev_base": 30.6285,
+   "ev_escalator": 32.775,
+   "p_up": 0.9474,
+   "p_down": 0.0527,
+   "p_even": 0.0,
+   "p10": 20.0,
+   "p50": 20.0,
+   "p90": 60.0,
+   "best": 600.0,
+   "worst": -160.0,
+   "p_any_escalator_win": 0.0722,
+   "p_any_escalator_loss": 0.0527,
+   "p_full_escalator": 0.0722,
+   "dist": [
+    {
+     "x": -160.0,
+     "p": 0.05265
+    },
+    {
+     "x": 20.0,
+     "p": 0.5997
+    },
+    {
+     "x": 60.0,
+     "p": 0.27548
+    },
+    {
+     "x": 600.0,
+     "p": 0.07218
+    }
+   ],
+   "delta_ev": -0.66
+  }
+ },
+ "teams": {
+  "BAL": {
+   "name": "Baltimore Ravens",
+   "record": "5-10-1",
+   "p_playoffs": 0.0,
+   "p_division": 0.0,
+   "p_conference": 0.0,
+   "p_superbowl": 0.0,
+   "market_sb": null,
+   "last_game": "L 30-37 at CIN",
+   "next_game": "vs PIT \u00b7 Sat Jan 9",
+   "next_at": "2027-01-10T05:00Z",
+   "next_opp": "PIT",
+   "next_home": true,
+   "eliminated": true,
+   "held_by": [
+    {
+     "player": "Rob",
+     "vs": "Andy"
+    },
+    {
+     "player": "Rob",
+     "vs": "Steve"
+    },
+    {
+     "player": "Darren",
+     "vs": "Steve"
+    },
+    {
+     "player": "Darren",
+     "vs": "Andy"
+    }
+   ]
+  },
+  "CIN": {
+   "name": "Cincinnati Bengals",
+   "record": "11-5",
+   "p_playoffs": 1.0,
+   "p_division": 1.0,
+   "p_conference": 0.1271,
+   "p_superbowl": 0.0581,
+   "market_sb": "+1400",
+   "last_game": "W 37-30 vs BAL",
+   "next_game": "vs CLE \u00b7 Sat Jan 9",
+   "next_at": "2027-01-10T05:00Z",
+   "next_opp": "CLE",
+   "next_home": true,
+   "eliminated": false,
+   "held_by": [
+    {
+     "player": "Darren",
+     "vs": "Rob"
+    }
+   ]
+  },
+  "DET": {
+   "name": "Detroit Lions",
+   "record": "12-3",
+   "p_playoffs": 1.0,
+   "p_division": 0.3649,
+   "p_conference": 0.1098,
+   "p_superbowl": 0.0527,
+   "market_sb": "+1500",
+   "last_game": "W 17-10 vs NYG",
+   "next_game": "at CHI \u00b7 Sun Jan 3",
+   "next_at": "2027-01-03T21:25Z",
+   "next_opp": "CHI",
+   "next_home": false,
+   "eliminated": false,
+   "held_by": [
+    {
+     "player": "Andy",
+     "vs": "Darren"
+    },
+    {
+     "player": "Andy",
+     "vs": "Steve"
+    },
+    {
+     "player": "Andy",
+     "vs": "Rob"
+    }
+   ]
+  },
+  "KC": {
+   "name": "Kansas City Chiefs",
+   "record": "10-5",
+   "p_playoffs": 0.9995,
+   "p_division": 0.1908,
+   "p_conference": 0.1423,
+   "p_superbowl": 0.0722,
+   "market_sb": "+1050",
+   "last_game": "W 20-9 vs SF",
+   "next_game": "at LAC \u00b7 Sat Jan 2",
+   "next_at": "2027-01-03T01:00Z",
+   "next_opp": "LAC",
+   "next_home": false,
+   "eliminated": false,
+   "held_by": [
+    {
+     "player": "Rob",
+     "vs": "Darren"
+    },
+    {
+     "player": "Steve",
+     "vs": "Rob"
+    },
+    {
+     "player": "Steve",
+     "vs": "Andy"
+    },
+    {
+     "player": "Steve",
+     "vs": "Darren"
+    }
+   ]
+  }
+ },
+ "rooting": {
+  "label": "Week 17",
+  "by_person": {
+   "Rob": [
+    {
+     "game": "DET @ CHI",
+     "kickoff": "2027-01-03T21:25Z",
+     "root_for": "CHI",
+     "against": "DET",
+     "dollars": 4.27,
+     "why": "The Lions are Andy's team against you"
+    },
+    {
+     "game": "WSH @ JAX",
+     "kickoff": "2027-01-02T21:30Z",
+     "root_for": "JAX",
+     "against": "WSH",
+     "dollars": 3.41,
+     "why": "Shifts the AFC playoff picture for the Ravens"
+    },
+    {
+     "game": "KC @ LAC",
+     "kickoff": "2027-01-03T01:00Z",
+     "root_for": "KC",
+     "against": "LAC",
+     "dollars": 2.48,
+     "why": "The Chiefs are your team against Darren; the Chiefs are Steve's team against you"
+    },
+    {
+     "game": "PIT @ TEN",
+     "kickoff": "2027-01-03T18:00Z",
+     "root_for": "PIT",
+     "against": "TEN",
+     "dollars": 1.61,
+     "why": "Shapes the AFC North race for the Ravens"
+    },
+    {
+     "game": "MIN @ NYJ",
+     "kickoff": "2027-01-03T18:00Z",
+     "root_for": "MIN",
+     "against": "NYJ",
+     "dollars": 1.15,
+     "why": "Shapes the NFC North race for the Lions"
+    }
+   ],
+   "Andy": [
+    {
+     "game": "DET @ CHI",
+     "kickoff": "2027-01-03T21:25Z",
+     "root_for": "DET",
+     "against": "CHI",
+     "dollars": 11.67,
+     "why": "The Lions are your team against Rob and Darren and Steve"
+    },
+    {
+     "game": "DEN @ NE",
+     "kickoff": "2027-01-04T01:20Z",
+     "root_for": "DEN",
+     "against": "NE",
+     "dollars": 5.03,
+     "why": "Shapes the AFC West race for the Chiefs"
+    },
+    {
+     "game": "KC @ LAC",
+     "kickoff": "2027-01-03T01:00Z",
+     "root_for": "LAC",
+     "against": "KC",
+     "dollars": 3.26,
+     "why": "The Chiefs are Steve's team against you"
+    },
+    {
+     "game": "IND @ CLE",
+     "kickoff": "2027-01-03T18:00Z",
+     "root_for": "IND",
+     "against": "CLE",
+     "dollars": 2.82,
+     "why": "Shapes the AFC North race for the Ravens"
+    },
+    {
+     "game": "PHI @ SF",
+     "kickoff": "2027-01-03T21:25Z",
+     "root_for": "PHI",
+     "against": "SF",
+     "dollars": 1.98,
+     "why": "Shifts the NFC playoff picture for the Lions"
+    }
+   ],
+   "Darren": [
+    {
+     "game": "KC @ LAC",
+     "kickoff": "2027-01-03T01:00Z",
+     "root_for": "LAC",
+     "against": "KC",
+     "dollars": 5.61,
+     "why": "The Chiefs are Rob and Steve's team against you"
+    },
+    {
+     "game": "DEN @ NE",
+     "kickoff": "2027-01-04T01:20Z",
+     "root_for": "DEN",
+     "against": "NE",
+     "dollars": 3.76,
+     "why": "Shapes the AFC West race for the Chiefs"
+    },
+    {
+     "game": "PHI @ SF",
+     "kickoff": "2027-01-03T21:25Z",
+     "root_for": "SF",
+     "against": "PHI",
+     "dollars": 3.67,
+     "why": "Shifts the NFC playoff picture for the Lions"
+    },
+    {
+     "game": "WSH @ JAX",
+     "kickoff": "2027-01-02T21:30Z",
+     "root_for": "WSH",
+     "against": "JAX",
+     "dollars": 2.2,
+     "why": "Shifts the AFC playoff picture for the Chiefs"
+    },
+    {
+     "game": "HOU @ GB",
+     "kickoff": "2027-01-05T01:15Z",
+     "root_for": "HOU",
+     "against": "GB",
+     "dollars": 2.07,
+     "why": "Shapes the NFC North race for the Lions"
+    }
+   ],
+   "Steve": [
+    {
+     "game": "DEN @ NE",
+     "kickoff": "2027-01-04T01:20Z",
+     "root_for": "NE",
+     "against": "DEN",
+     "dollars": 9.32,
+     "why": "Shapes the AFC West race for the Chiefs"
+    },
+    {
+     "game": "KC @ LAC",
+     "kickoff": "2027-01-03T01:00Z",
+     "root_for": "KC",
+     "against": "LAC",
+     "dollars": 6.39,
+     "why": "The Chiefs are your team against Rob and Andy and Darren"
+    },
+    {
+     "game": "DET @ CHI",
+     "kickoff": "2027-01-03T21:25Z",
+     "root_for": "CHI",
+     "against": "DET",
+     "dollars": 5.77,
+     "why": "The Lions are Andy's team against you"
+    },
+    {
+     "game": "LV @ ARI",
+     "kickoff": "2027-01-03T21:05Z",
+     "root_for": "ARI",
+     "against": "LV",
+     "dollars": 2.35,
+     "why": "Shapes the AFC West race for the Chiefs"
+    },
+    {
+     "game": "HOU @ GB",
+     "kickoff": "2027-01-05T01:15Z",
+     "root_for": "GB",
+     "against": "HOU",
+     "dollars": 2.07,
+     "why": "Shapes the NFC North race for the Lions"
+    }
+   ]
+  }
+ },
+ "history": [
+  {
+   "label": "Preseason",
+   "date": "2026-09-12",
+   "pairings": {
+    "Rob-Andy": {
+     "p_a": 0.569,
+     "ev_a": 7.19
+    },
+    "Rob-Darren": {
+     "p_a": 0.5122,
+     "ev_a": 2.15
+    },
+    "Rob-Steve": {
+     "p_a": 0.5746,
+     "ev_a": 6.92
+    },
+    "Andy-Darren": {
+     "p_a": 0.3921,
+     "ev_a": -7.19
+    },
+    "Andy-Steve": {
+     "p_a": 0.4854,
+     "ev_a": -0.08
+    },
+    "Darren-Steve": {
+     "p_a": 0.5746,
+     "ev_a": 6.92
+    }
+   },
+   "people": {
+    "Rob": {
+     "ev": 16.26
+    },
+    "Andy": {
+     "ev": -14.45
+    },
+    "Darren": {
+     "ev": 11.96
+    },
+    "Steve": {
+     "ev": -13.76
+    }
+   },
+   "teams_sb": {
+    "BAL": 0.0651,
+    "CIN": 0.0421,
+    "DET": 0.0449,
+    "KC": 0.047
+   }
+  },
+  {
+   "label": "After Week 1",
+   "date": "2026-09-17",
+   "pairings": {
+    "Rob-Andy": {
+     "p_a": 0.6139,
+     "ev_a": 11.4
+    },
+    "Rob-Darren": {
+     "p_a": 0.5165,
+     "ev_a": 2.71
+    },
+    "Rob-Steve": {
+     "p_a": 0.5741,
+     "ev_a": 7.86
+    },
+    "Andy-Darren": {
+     "p_a": 0.3861,
+     "ev_a": -11.4
+    },
+    "Andy-Steve": {
+     "p_a": 0.4586,
+     "ev_a": -3.6
+    },
+    "Darren-Steve": {
+     "p_a": 0.5741,
+     "ev_a": 7.86
+    }
+   },
+   "people": {
+    "Rob": {
+     "ev": 21.97
+    },
+    "Andy": {
+     "ev": -26.4
+    },
+    "Darren": {
+     "ev": 16.55
+    },
+    "Steve": {
+     "ev": -12.12
+    }
+   },
+   "teams_sb": {
+    "BAL": 0.0808,
+    "CIN": 0.0423,
+    "DET": 0.0428,
+    "KC": 0.0536
+   }
+  },
+  {
+   "label": "After Week 2",
+   "date": "2026-09-24",
+   "pairings": {
+    "Rob-Andy": {
+     "p_a": 0.6176,
+     "ev_a": 12.05
+    },
+    "Rob-Darren": {
+     "p_a": 0.5213,
+     "ev_a": 3.87
+    },
+    "Rob-Steve": {
+     "p_a": 0.4988,
+     "ev_a": 2.73
+    },
+    "Andy-Darren": {
+     "p_a": 0.3824,
+     "ev_a": -12.05
+    },
+    "Andy-Steve": {
+     "p_a": 0.3629,
+     "ev_a": -10.06
+    },
+    "Darren-Steve": {
+     "p_a": 0.4988,
+     "ev_a": 2.73
+    }
+   },
+   "people": {
+    "Rob": {
+     "ev": 18.65
+    },
+    "Andy": {
+     "ev": -34.16
+    },
+    "Darren": {
+     "ev": 10.91
+    },
+    "Steve": {
+     "ev": 4.6
+    }
+   },
+   "teams_sb": {
+    "BAL": 0.0777,
+    "CIN": 0.0455,
+    "DET": 0.0369,
+    "KC": 0.0622
+   }
+  },
+  {
+   "label": "After Week 3",
+   "date": "2026-10-01",
+   "pairings": {
+    "Rob-Andy": {
+     "p_a": 0.599,
+     "ev_a": 10.49
+    },
+    "Rob-Darren": {
+     "p_a": 0.5651,
+     "ev_a": 6.95
+    },
+    "Rob-Steve": {
+     "p_a": 0.5061,
+     "ev_a": 1.7
+    },
+    "Andy-Darren": {
+     "p_a": 0.401,
+     "ev_a": -10.49
+    },
+    "Andy-Steve": {
+     "p_a": 0.3979,
+     "ev_a": -9.16
+    },
+    "Darren-Steve": {
+     "p_a": 0.5061,
+     "ev_a": 1.7
+    }
+   },
+   "people": {
+    "Rob": {
+     "ev": 19.14
+    },
+    "Andy": {
+     "ev": -30.14
+    },
+    "Darren": {
+     "ev": 5.24
+    },
+    "Steve": {
+     "ev": 5.76
+    }
+   },
+   "teams_sb": {
+    "BAL": 0.0781,
+    "CIN": 0.0459,
+    "DET": 0.0419,
+    "KC": 0.0701
+   }
+  },
+  {
+   "label": "After Week 4",
+   "date": "2026-10-08",
+   "pairings": {
+    "Rob-Andy": {
+     "p_a": 0.7102,
+     "ev_a": 19.16
+    },
+    "Rob-Darren": {
+     "p_a": 0.6349,
+     "ev_a": 12.61
+    },
+    "Rob-Steve": {
+     "p_a": 0.4962,
+     "ev_a": 1.04
+    },
+    "Andy-Darren": {
+     "p_a": 0.2898,
+     "ev_a": -19.16
+    },
+    "Andy-Steve": {
+     "p_a": 0.2843,
+     "ev_a": -18.19
+    },
+    "Darren-Steve": {
+     "p_a": 0.4962,
+     "ev_a": 1.04
+    }
+   },
+   "people": {
+    "Rob": {
+     "ev": 32.82
+    },
+    "Andy": {
+     "ev": -56.51
+    },
+    "Darren": {
+     "ev": 7.59
+    },
+    "Steve": {
+     "ev": 16.1
+    }
+   },
+   "teams_sb": {
+    "BAL": 0.0875,
+    "CIN": 0.0408,
+    "DET": 0.0278,
+    "KC": 0.0809
+   }
+  },
+  {
+   "label": "After Week 5",
+   "date": "2026-10-15",
+   "pairings": {
+    "Rob-Andy": {
+     "p_a": 0.7193,
+     "ev_a": 20.25
+    },
+    "Rob-Darren": {
+     "p_a": 0.6248,
+     "ev_a": 11.88
+    },
+    "Rob-Steve": {
+     "p_a": 0.5206,
+     "ev_a": 3.65
+    },
+    "Andy-Darren": {
+     "p_a": 0.2807,
+     "ev_a": -20.25
+    },
+    "Andy-Steve": {
+     "p_a": 0.3091,
+     "ev_a": -16.28
+    },
+    "Darren-Steve": {
+     "p_a": 0.5206,
+     "ev_a": 3.65
+    }
+   },
+   "people": {
+    "Rob": {
+     "ev": 35.78
+    },
+    "Andy": {
+     "ev": -56.78
+    },
+    "Darren": {
+     "ev": 12.02
+    },
+    "Steve": {
+     "ev": 8.99
+    }
+   },
+   "teams_sb": {
+    "BAL": 0.0951,
+    "CIN": 0.0411,
+    "DET": 0.0313,
+    "KC": 0.0794
+   }
+  },
+  {
+   "label": "After Week 6",
+   "date": "2026-10-22",
+   "pairings": {
+    "Rob-Andy": {
+     "p_a": 0.6486,
+     "ev_a": 13.9
+    },
+    "Rob-Darren": {
+     "p_a": 0.6533,
+     "ev_a": 16.77
+    },
+    "Rob-Steve": {
+     "p_a": 0.4051,
+     "ev_a": -7.65
+    },
+    "Andy-Darren": {
+     "p_a": 0.3514,
+     "ev_a": -13.9
+    },
+    "Andy-Steve": {
+     "p_a": 0.2803,
+     "ev_a": -20.6
+    },
+    "Darren-Steve": {
+     "p_a": 0.4051,
+     "ev_a": -7.65
+    }
+   },
+   "people": {
+    "Rob": {
+     "ev": 23.01
+    },
+    "Andy": {
+     "ev": -48.39
+    },
+    "Darren": {
+     "ev": -10.52
+    },
+    "Steve": {
+     "ev": 35.9
+    }
+   },
+   "teams_sb": {
+    "BAL": 0.0749,
+    "CIN": 0.0373,
+    "DET": 0.0307,
+    "KC": 0.0964
+   }
+  },
+  {
+   "label": "After Week 7",
+   "date": "2026-10-29",
+   "pairings": {
+    "Rob-Andy": {
+     "p_a": 0.5179,
+     "ev_a": 3.75
+    },
+    "Rob-Darren": {
+     "p_a": 0.5664,
+     "ev_a": 9.19
+    },
+    "Rob-Steve": {
+     "p_a": 0.3549,
+     "ev_a": -11.09
+    },
+    "Andy-Darren": {
+     "p_a": 0.4821,
+     "ev_a": -3.75
+    },
+    "Andy-Steve": {
+     "p_a": 0.3561,
+     "ev_a": -14.07
+    },
+    "Darren-Steve": {
+     "p_a": 0.3549,
+     "ev_a": -11.09
+    }
+   },
+   "people": {
+    "Rob": {
+     "ev": 1.85
+    },
+    "Andy": {
+     "ev": -21.57
+    },
+    "Darren": {
+     "ev": -16.53
+    },
+    "Steve": {
+     "ev": 36.25
+    }
+   },
+   "teams_sb": {
+    "BAL": 0.0535,
+    "CIN": 0.0465,
+    "DET": 0.0366,
+    "KC": 0.0828
+   }
+  },
+  {
+   "label": "After Week 8",
+   "date": "2026-11-05",
+   "pairings": {
+    "Rob-Andy": {
+     "p_a": 0.2308,
+     "ev_a": -16.24
+    },
+    "Rob-Darren": {
+     "p_a": 0.4516,
+     "ev_a": 1.74
+    },
+    "Rob-Steve": {
+     "p_a": 0.1759,
+     "ev_a": -24.9
+    },
+    "Andy-Darren": {
+     "p_a": 0.7692,
+     "ev_a": 16.24
+    },
+    "Andy-Steve": {
+     "p_a": 0.4407,
+     "ev_a": -8.84
+    },
+    "Darren-Steve": {
+     "p_a": 0.1759,
+     "ev_a": -24.9
+    }
+   },
+   "people": {
+    "Rob": {
+     "ev": -39.4
+    },
+    "Andy": {
+     "ev": 23.63
+    },
+    "Darren": {
+     "ev": -42.87
+    },
+    "Steve": {
+     "ev": 58.64
+    }
+   },
+   "teams_sb": {
+    "BAL": 0.0085,
+    "CIN": 0.0544,
+    "DET": 0.0389,
+    "KC": 0.0748
+   }
+  },
+  {
+   "label": "After Week 9",
+   "date": "2026-11-12",
+   "pairings": {
+    "Rob-Andy": {
+     "p_a": 0.1774,
+     "ev_a": -19.2
+    },
+    "Rob-Darren": {
+     "p_a": 0.4291,
+     "ev_a": -0.11
+    },
+    "Rob-Steve": {
+     "p_a": 0.1351,
+     "ev_a": -27.23
+    },
+    "Andy-Darren": {
+     "p_a": 0.8226,
+     "ev_a": 19.2
+    },
+    "Andy-Steve": {
+     "p_a": 0.4669,
+     "ev_a": -7.66
+    },
+    "Darren-Steve": {
+     "p_a": 0.1351,
+     "ev_a": -27.23
+    }
+   },
+   "people": {
+    "Rob": {
+     "ev": -46.54
+    },
+    "Andy": {
+     "ev": 30.75
+    },
+    "Darren": {
+     "ev": -46.32
+    },
+    "Steve": {
+     "ev": 62.12
+    }
+   },
+   "teams_sb": {
+    "BAL": 0.0056,
+    "CIN": 0.0606,
+    "DET": 0.0406,
+    "KC": 0.0758
+   }
+  },
+  {
+   "label": "After Week 10",
+   "date": "2026-11-19",
+   "pairings": {
+    "Rob-Andy": {
+     "p_a": 0.104,
+     "ev_a": -22.95
+    },
+    "Rob-Darren": {
+     "p_a": 0.3825,
+     "ev_a": -4.37
+    },
+    "Rob-Steve": {
+     "p_a": 0.0787,
+     "ev_a": -30.41
+    },
+    "Andy-Darren": {
+     "p_a": 0.896,
+     "ev_a": 22.95
+    },
+    "Andy-Steve": {
+     "p_a": 0.4792,
+     "ev_a": -7.29
+    },
+    "Darren-Steve": {
+     "p_a": 0.0787,
+     "ev_a": -30.41
+    }
+   },
+   "people": {
+    "Rob": {
+     "ev": -57.73
+    },
+    "Andy": {
+     "ev": 38.6
+    },
+    "Darren": {
+     "ev": -48.99
+    },
+    "Steve": {
+     "ev": 68.12
+    }
+   },
+   "teams_sb": {
+    "BAL": 0.0032,
+    "CIN": 0.0768,
+    "DET": 0.0427,
+    "KC": 0.0786
+   }
+  },
+  {
+   "label": "After Week 11",
+   "date": "2026-11-25",
+   "pairings": {
+    "Rob-Andy": {
+     "p_a": 0.0421,
+     "ev_a": -26.76
+    },
+    "Rob-Darren": {
+     "p_a": 0.3876,
+     "ev_a": -4.84
+    },
+    "Rob-Steve": {
+     "p_a": 0.042,
+     "ev_a": -32.07
+    },
+    "Andy-Darren": {
+     "p_a": 0.9579,
+     "ev_a": 26.76
+    },
+    "Andy-Steve": {
+     "p_a": 0.506,
+     "ev_a": -5.06
+    },
+    "Darren-Steve": {
+     "p_a": 0.042,
+     "ev_a": -32.07
+    }
+   },
+   "people": {
+    "Rob": {
+     "ev": -63.67
+    },
+    "Andy": {
+     "ev": 48.47
+    },
+    "Darren": {
+     "ev": -53.99
+    },
+    "Steve": {
+     "ev": 69.19
+    }
+   },
+   "teams_sb": {
+    "BAL": 0.0027,
+    "CIN": 0.081,
+    "DET": 0.0496,
+    "KC": 0.0791
+   }
+  },
+  {
+   "label": "After Week 12",
+   "date": "2026-12-03",
+   "pairings": {
+    "Rob-Andy": {
+     "p_a": 0.0546,
+     "ev_a": -24.87
+    },
+    "Rob-Darren": {
+     "p_a": 0.3275,
+     "ev_a": -6.3
+    },
+    "Rob-Steve": {
+     "p_a": 0.1021,
+     "ev_a": -30.42
+    },
+    "Andy-Darren": {
+     "p_a": 0.9454,
+     "ev_a": 24.87
+    },
+    "Andy-Steve": {
+     "p_a": 0.6236,
+     "ev_a": -2.51
+    },
+    "Darren-Steve": {
+     "p_a": 0.1021,
+     "ev_a": -30.42
+    }
+   },
+   "people": {
+    "Rob": {
+     "ev": -61.59
+    },
+    "Andy": {
+     "ev": 47.22
+    },
+    "Darren": {
+     "ev": -48.99
+    },
+    "Steve": {
+     "ev": 63.36
+    }
+   },
+   "teams_sb": {
+    "BAL": 0.0017,
+    "CIN": 0.079,
+    "DET": 0.0409,
+    "KC": 0.0823
+   }
+  },
+  {
+   "label": "After Week 13",
+   "date": "2026-12-10",
+   "pairings": {
+    "Rob-Andy": {
+     "p_a": 0.0242,
+     "ev_a": -27.35
+    },
+    "Rob-Darren": {
+     "p_a": 0.5288,
+     "ev_a": 6.46
+    },
+    "Rob-Steve": {
+     "p_a": 0.0124,
+     "ev_a": -37.86
+    },
+    "Andy-Darren": {
+     "p_a": 0.9758,
+     "ev_a": 27.35
+    },
+    "Andy-Steve": {
+     "p_a": 0.4037,
+     "ev_a": -13.88
+    },
+    "Darren-Steve": {
+     "p_a": 0.0124,
+     "ev_a": -37.86
+    }
+   },
+   "people": {
+    "Rob": {
+     "ev": -58.75
+    },
+    "Andy": {
+     "ev": 40.82
+    },
+    "Darren": {
+     "ev": -71.67
+    },
+    "Steve": {
+     "ev": 89.6
+    }
+   },
+   "teams_sb": {
+    "BAL": 0.0014,
+    "CIN": 0.0738,
+    "DET": 0.0476,
+    "KC": 0.1033
+   }
+  },
+  {
+   "label": "After Week 14",
+   "date": "2026-12-17",
+   "pairings": {
+    "Rob-Andy": {
+     "p_a": 0.0038,
+     "ev_a": -27.98
+    },
+    "Rob-Darren": {
+     "p_a": 0.5309,
+     "ev_a": 3.98
+    },
+    "Rob-Steve": {
+     "p_a": 0.0035,
+     "ev_a": -35.97
+    },
+    "Andy-Darren": {
+     "p_a": 0.9962,
+     "ev_a": 27.98
+    },
+    "Andy-Steve": {
+     "p_a": 0.444,
+     "ev_a": -10.21
+    },
+    "Darren-Steve": {
+     "p_a": 0.0035,
+     "ev_a": -35.97
+    }
+   },
+   "people": {
+    "Rob": {
+     "ev": -59.97
+    },
+    "Andy": {
+     "ev": 45.76
+    },
+    "Darren": {
+     "ev": -67.93
+    },
+    "Steve": {
+     "ev": 82.15
+    }
+   },
+   "teams_sb": {
+    "BAL": 0.0009,
+    "CIN": 0.0752,
+    "DET": 0.0461,
+    "KC": 0.0904
+   }
+  },
+  {
+   "label": "After Week 15",
+   "date": "2026-12-24",
+   "pairings": {
+    "Rob-Andy": {
+     "p_a": 0.0,
+     "ev_a": -28.02
+    },
+    "Rob-Darren": {
+     "p_a": 0.5658,
+     "ev_a": 17.47
+    },
+    "Rob-Steve": {
+     "p_a": 0.0,
+     "ev_a": -45.07
+    },
+    "Andy-Darren": {
+     "p_a": 1.0,
+     "ev_a": 28.02
+    },
+    "Andy-Steve": {
+     "p_a": 0.5253,
+     "ev_a": -16.04
+    },
+    "Darren-Steve": {
+     "p_a": 0.0,
+     "ev_a": -45.07
+    }
+   },
+   "people": {
+    "Rob": {
+     "ev": -55.63
+    },
+    "Andy": {
+     "ev": 40.01
+    },
+    "Darren": {
+     "ev": -90.57
+    },
+    "Steve": {
+     "ev": 106.18
+    }
+   },
+   "teams_sb": {
+    "BAL": 0.0,
+    "CIN": 0.0568,
+    "DET": 0.0446,
+    "KC": 0.1393
+   }
+  },
+  {
+   "label": "After Week 16",
+   "date": "2026-12-31",
+   "pairings": {
+    "Rob-Andy": {
+     "p_a": 0.0,
+     "ev_a": -29.13
+    },
+    "Rob-Darren": {
+     "p_a": 0.5021,
+     "ev_a": 3.81
+    },
+    "Rob-Steve": {
+     "p_a": 0.0,
+     "ev_a": -32.99
+    },
+    "Andy-Darren": {
+     "p_a": 1.0,
+     "ev_a": 29.13
+    },
+    "Andy-Steve": {
+     "p_a": 0.6443,
+     "ev_a": 1.91
+    },
+    "Darren-Steve": {
+     "p_a": 0.0,
+     "ev_a": -32.99
+    }
+   },
+   "people": {
+    "Rob": {
+     "ev": -58.3
+    },
+    "Andy": {
+     "ev": 60.16
+    },
+    "Darren": {
+     "ev": -65.93
+    },
+    "Steve": {
+     "ev": 64.06
+    }
+   },
+   "teams_sb": {
+    "BAL": 0.0,
+    "CIN": 0.0514,
+    "DET": 0.0507,
+    "KC": 0.0722
+   }
+  }
+ ],
+ "news": [
+  {
+   "headline": "NFL Week 17 predictions: Upset picks, stat lines, touchdown scorers, more",
+   "published": "2027-01-02T11:40:33Z",
+   "byline": "Matt Bowen, Pamela Maldonado, Ben Solak and Seth Walder",
+   "summary": "Bounce-back for Parker Washington? Jets upsetting the Vikings? Ashton Jeanty finding the end zone? Let's predict 12 things for Week 17.",
+   "link": "https://www.espn.com/nfl/story/_/id/50920561/week-17-predictions-upsets-touchdowns-stats-2026",
+   "teams": [
+    "DET",
+    "KC"
+   ],
+   "affects": [
+    "Andy",
+    "Rob",
+    "Steve"
+   ]
+  },
+  {
+   "headline": "NFL players chasing millions in incentives over next 2 weeks",
+   "published": "2027-01-02T11:00:11Z",
+   "byline": "Marc Raimondi",
+   "summary": "The playoffs might be out of reach for some players, but contract bonuses can still provide inspiration.",
+   "link": "https://www.espn.com/nfl/story/_/id/50938666/incentives-bonuses-contract-sam-darnold-travis-kelce",
+   "teams": [
+    "CIN",
+    "KC"
+   ],
+   "affects": [
+    "Darren",
+    "Rob",
+    "Steve"
+   ]
+  },
+  {
+   "headline": "Lions' Jack Campbell gives positive update on health in wake of neck injury",
+   "published": "2027-01-02T06:16:44Z",
+   "byline": null,
+   "summary": "Jack Campbell, the Lions star who suffered a serious neck injury in a game two months ago, said Friday he has \"full movement and mobility in all extremities.\"",
+   "link": "https://www.espn.com/nfl/story/_/id/50940981/lions-jack-campbell-gives-positive-update-health",
+   "teams": [
+    "DET"
+   ],
+   "affects": [
+    "Andy"
+   ]
+  },
+  {
+   "headline": "Lions RB Gibbs will play, safeties Branch, Joseph ruled out vs. Bears",
+   "published": "2027-01-01T22:05:30Z",
+   "byline": "Eric Woodyard",
+   "summary": "Lions star RB Jahmyr Gibbs will play Sunday against the Bears, but starting safeties Brian Branch and Kerby Joseph have been ruled out for the NFC North clash.",
+   "link": "https://www.espn.com/nfl/story/_/id/50939357/lions-rb-jahmyr-gibbs-good-go-vs-bears-says-campbell",
+   "teams": [
+    "DET"
+   ],
+   "affects": [
+    "Andy"
+   ]
+  },
+  {
+   "headline": "NFL Week 17 uniforms: Bengals go all-white, Ravens counter with 'Darkness Falls'",
+   "published": "2027-01-01T19:47:50Z",
+   "byline": "Anthony Gharib",
+   "summary": "Here's a look at what each NFL team is wearing in Week 17, led by an alternate look from the Cincinnati Bengals.",
+   "link": "https://www.espn.com/nfl/story/_/id/50914016/nfl-week-17-uniforms",
+   "teams": [
+    "BAL",
+    "CIN",
+    "DET",
+    "KC"
+   ],
+   "affects": [
+    "Andy",
+    "Darren",
+    "Rob",
+    "Steve"
+   ]
+  },
+  {
+   "headline": "'Doesn't get any better than this:' Bears-Lions roundtable: Key matchup, best bet, health checks",
+   "published": "2027-01-01T18:56:09Z",
+   "byline": "Courtney Cronin and Eric Woodyard",
+   "summary": "The NFC North title is at stake when the Lions visit the Bears at Soldier Field. Our experts break it all down.",
+   "link": "https://www.espn.com/nfl/story/_/id/50921455/bears-lions-nfc-north-title-matchups-betting",
+   "teams": [
+    "DET"
+   ],
+   "affects": [
+    "Andy"
+   ]
+  },
+  {
+   "headline": "Brissett's late fumble headlines Ravens' loss to Bengals",
+   "published": "2027-01-01T15:21:17Z",
+   "byline": null,
+   "summary": "Jamison Hensley details the Ravens' 37-30 loss to the Bengals on Thursday night.",
+   "link": "https://www.espn.com/video/clip/_/id/50938257/brissett-late-fumble-headlines-ravens-loss-bengals",
+   "teams": [
+    "BAL"
+   ],
+   "affects": [
+    "Darren",
+    "Rob"
+   ]
+  },
+  {
+   "headline": "Bengals clinch first AFC North title since 2022",
+   "published": "2027-01-01T14:53:20Z",
+   "byline": null,
+   "summary": "Ben Baby breaks down Cincinnati's 37-30 overtime win over Baltimore to clinch its first AFC North title since 2022.",
+   "link": "https://www.espn.com/video/clip/_/id/50938109/bengals-clinch-first-afc-north-title-2022",
+   "teams": [
+    "CIN"
+   ],
+   "affects": [
+    "Darren"
+   ]
+  },
+  {
+   "headline": "Why Donte Whitner is pumping the brakes on the Bengals after they won AFC North",
+   "published": "2027-01-01T14:50:29Z",
+   "byline": null,
+   "summary": "Why Donte Whitner is pumping the brakes on the Bengals after they won AFC North",
+   "link": "https://www.espn.com/video/clip/_/id/50938072/why-donte-whitner-pumping-brakes-bengals-won-afc-north",
+   "teams": [
+    "CIN"
+   ],
+   "affects": [
+    "Darren"
+   ]
+  },
+  {
+   "headline": "Week 17 betting preview: Analysis, best bets and touchdown predictions",
+   "published": "2027-01-01T14:19:37Z",
+   "byline": "Ben Solak, Seth Walder, Matt Bowen and Mike Clay",
+   "summary": "Our experts dive into the odds and player props for Week 17 and offer their betting tips and favorite plays.",
+   "link": "https://www.espn.com/espn/betting/story/_/id/50931366/week-17-nfl-odds-best-bets-touchdown-predictions",
+   "teams": [
+    "DET"
+   ],
+   "affects": [
+    "Andy"
+   ]
+  },
+  {
+   "headline": "NFL Week 17 preview: Picks, predictions, schedule, betting odds, key stats",
+   "published": "2027-01-01T13:15:16Z",
+   "byline": "NFL Nation, Pamela Maldonado and Seth Walder",
+   "summary": "Get ready for Lions-Bears, Giants-Cowboys, Seahawks-Panthers and more. We have picks, predictions and more for 15 remaining games this week.",
+   "link": "https://www.espn.com/nfl/story/_/id/50922282/week-17-picks-predictions-schedule-stats-odds-2026",
+   "teams": [
+    "DET",
+    "KC"
+   ],
+   "affects": [
+    "Andy",
+    "Rob",
+    "Steve"
+   ]
+  },
+  {
+   "headline": "Joe Burrow rallies Bengals to AFC North title, calls it just 'a stepping stone'",
+   "published": "2027-01-01T13:09:26Z",
+   "byline": "Ben Baby",
+   "summary": "Joe Burrow threw for 410 yards and four touchdowns to rally the Bengals past the Ravens in overtime to clinch the franchise's first AFC North title since 2022.",
+   "link": "https://www.espn.com/nfl/story/_/id/50936077/joe-burrow-rallies-bengals-afc-north-title-see-stepping-stone",
+   "teams": [
+    "CIN"
+   ],
+   "affects": [
+    "Darren"
+   ]
+  },
+  {
+   "headline": "Ravens fumble away shot at upset, fall in OT to Bengals in latest collapse",
+   "published": "2027-01-01T13:04:31Z",
+   "byline": "Jamison Hensley",
+   "summary": "Jacoby Brissett's late fumble set the stage for another Ravens heartbreaker, who fell to the Bengals for their fifth defeat of the season after leading by at least seven in the fourth quarter.",
+   "link": "https://www.espn.com/nfl/story/_/id/50936139/ravens-drop-another-heartbreaker-fall-bengals-over",
+   "teams": [
+    "BAL"
+   ],
+   "affects": [
+    "Darren",
+    "Rob"
+   ]
+  },
+  {
+   "headline": "2027 NFL draft order projections for Round 1, chances for top pick in Week 17",
+   "published": "2027-01-01T11:32:22Z",
+   "byline": "ESPN staff",
+   "summary": "ESPN's Football Power Index is projecting the full draft order for Round 1 in Week 17. Who is trending toward a top-10 pick?",
+   "link": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
+   "teams": [
+    "BAL",
+    "CIN",
+    "DET",
+    "KC"
+   ],
+   "affects": [
+    "Andy",
+    "Darren",
+    "Rob",
+    "Steve"
+   ]
+  },
+  {
+   "headline": "Bengals win AFC North title with 37-30 victory over Ravens",
+   "published": "2027-01-01T07:01:32Z",
+   "byline": null,
+   "summary": "\u2014 Joe Burrow and Dexter Lawrence made sure Cincinnati Bengals fans were able to ring in the new year on a celebratory note.",
+   "link": "http://www.espn.com/nfl/recap?gameId=401873156",
+   "teams": [
+    "BAL"
+   ],
+   "affects": [
+    "Darren",
+    "Rob"
+   ]
+  },
+  {
+   "headline": "Bengals pull off OT stunner against Ravens to clinch AFC North",
+   "published": "2027-01-01T06:26:49Z",
+   "byline": "Jamison Hensley and Ben Baby",
+   "summary": "Cincinnati beats Baltimore and clinches the team's first playoff berth since 2022. Here's what we learned.\ufeff",
+   "link": "https://www.espn.com/nfl/story/_/id/50931670/2026-nfl-baltimore-ravens-cincinnati-bengals-week-17",
+   "teams": [
+    "BAL",
+    "CIN"
+   ],
+   "affects": [
+    "Darren",
+    "Rob"
+   ]
+  },
+  {
+   "headline": "Bengals beat Ravens in OT to clinch AFC North title",
+   "published": "2027-01-01T04:56:20Z",
+   "byline": null,
+   "summary": "Bengals beat Ravens in OT to clinch AFC North title ",
+   "link": "https://www.espn.com/video/clip/_/id/50935551/bengals-beat-ravens-ot-clinch-afc-north-title",
+   "teams": [
+    "BAL",
+    "CIN"
+   ],
+   "affects": [
+    "Darren",
+    "Rob"
+   ]
+  },
+  {
+   "headline": "Live tracking 2026 NFL playoff picture in Week 17: Bracket, seeds, draft order",
+   "published": "2027-01-01T04:53:18Z",
+   "byline": null,
+   "summary": "We're following the NFL playoff picture and tight races, plus the projected draft order. Which teams will make the postseason field?",
+   "link": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances",
+   "teams": [
+    "KC"
+   ],
+   "affects": [
+    "Rob",
+    "Steve"
+   ]
+  },
+  {
+   "headline": "Week 17 TNF highlights: Bengals pull out OT win over Ravens",
+   "published": "2027-01-01T04:51:54Z",
+   "byline": "Jamison Hensley and Ben Baby",
+   "summary": "Take a look back at the biggest plays and touchdowns from Thursday night's Cincinnati win against Baltimore.",
+   "link": "https://www.espn.com/nfl/story/_/id/50931762/nfl-thursday-night-football-ravens-bengals-week-17",
+   "teams": [
+    "BAL"
+   ],
+   "affects": [
+    "Darren",
+    "Rob"
+   ]
+  },
+  {
+   "headline": "Dressed for the occasion: Joe Burrow leads best NFL arrivals of Week 17",
+   "published": "2026-12-31T23:30:55Z",
+   "byline": "ESPN Staff",
+   "summary": "NFL players set the tone in Week 17 by arriving in style.",
+   "link": "https://www.espn.com/nfl/story/_/id/50932950/nfl-fashion-arrivals-week-17",
+   "teams": [
+    "KC"
+   ],
+   "affects": [
+    "Rob",
+    "Steve"
+   ]
+  },
+  {
+   "headline": "Chiefs WR Worthy (shoulder) out vs. Chargers, missing first game of season",
+   "published": "2026-12-31T21:40:48Z",
+   "byline": "Nate Taylor",
+   "summary": "For the first time this season, the Chiefs will be without receiver Xavier Worthy, who was listed Thursday as out for Saturday's game against the Los Angeles Chargers.",
+   "link": "https://www.espn.com/nfl/story/_/id/50931954/chiefs-wr-worthy-shoulder-chargers",
+   "teams": [
+    "KC"
+   ],
+   "affects": [
+    "Rob",
+    "Steve"
+   ]
+  }
+ ],
+ "injuries": {
+  "BAL": [
+   {
+    "player": "Chidobe Awuzie",
+    "pos": "CB",
+    "status": "Out",
+    "detail": "Neck",
+    "date": "2026-12-31"
+   },
+   {
+    "player": "Kyle Hamilton",
+    "pos": "S",
+    "status": "Out",
+    "detail": "Groin",
+    "date": "2026-12-31"
+   },
+   {
+    "player": "Marlon Humphrey",
+    "pos": "CB",
+    "status": "Out",
+    "detail": "Neck",
+    "date": "2026-12-31"
+   },
+   {
+    "player": "Ronnie Stanley",
+    "pos": "OT",
+    "status": "Out",
+    "detail": "Ankle",
+    "date": "2026-12-31"
+   },
+   {
+    "player": "Jaylinn Hawkins",
+    "pos": "S",
+    "status": "Injured Reserve",
+    "detail": "Back",
+    "date": "2026-12-29"
+   },
+   {
+    "player": "Mike Green",
+    "pos": "LB",
+    "status": "Injured Reserve",
+    "detail": "Foot",
+    "date": "2026-12-29"
+   },
+   {
+    "player": "Kaimon Rucker",
+    "pos": "LB",
+    "status": "Questionable",
+    "detail": "Shoulder",
+    "date": "2027-01-01"
+   },
+   {
+    "player": "Nate Wiggins",
+    "pos": "CB",
+    "status": "Questionable",
+    "detail": "Knee",
+    "date": "2027-01-01"
+   }
+  ],
+  "CIN": [
+   {
+    "player": "Cedric Johnson",
+    "pos": "DE",
+    "status": "Out",
+    "detail": "Shoulder",
+    "date": "2026-12-31"
+   },
+   {
+    "player": "Dalton Risner",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Knee",
+    "date": "2026-12-31"
+   },
+   {
+    "player": "Dax Hill",
+    "pos": "CB",
+    "status": "Out",
+    "detail": "Concussion",
+    "date": "2026-12-31"
+   },
+   {
+    "player": "Shemar Stewart",
+    "pos": "DE",
+    "status": "Out",
+    "detail": "Knee",
+    "date": "2026-12-31"
+   },
+   {
+    "player": "Swayze Bozeman",
+    "pos": "LB",
+    "status": "Out",
+    "detail": "Neck",
+    "date": "2026-12-31"
+   },
+   {
+    "player": "Bryan Cook",
+    "pos": "S",
+    "status": "Questionable",
+    "detail": "Concussion",
+    "date": "2027-01-01"
+   }
+  ],
+  "DET": [
+   {
+    "player": "Brian Branch",
+    "pos": "S",
+    "status": "Out",
+    "detail": "Concussion",
+    "date": "2027-01-02"
+   },
+   {
+    "player": "Chris Hubbard",
+    "pos": "G",
+    "status": "Out",
+    "detail": "Knee - MCL",
+    "date": "2026-12-29"
+   },
+   {
+    "player": "Giovanni Manu",
+    "pos": "OT",
+    "status": "Out",
+    "detail": "Knee",
+    "date": "2027-01-02"
+   },
+   {
+    "player": "Kelvin Beachum",
+    "pos": "OT",
+    "status": "Out",
+    "detail": "Triceps",
+    "date": "2027-01-02"
+   },
+   {
+    "player": "Kerby Joseph",
+    "pos": "S",
+    "status": "Out",
+    "detail": "Personal",
+    "date": "2027-01-02"
+   },
+   {
+    "player": "Jack Campbell",
+    "pos": "LB",
+    "status": "Injured Reserve",
+    "detail": "Neck",
+    "date": "2027-01-02"
+   },
+   {
+    "player": "Malcolm Rodriguez",
+    "pos": "LB",
+    "status": "Injured Reserve",
+    "detail": "Ankle",
+    "date": "2027-01-02"
+   },
+   {
+    "player": "Thomas Harper",
+    "pos": "S",
+    "status": "Injured Reserve",
+    "detail": "Ankle",
+    "date": "2027-01-02"
+   },
+   {
+    "player": "DJ Wonnum",
+    "pos": "LB",
+    "status": "Questionable",
+    "detail": "Back",
+    "date": "2027-01-02"
+   },
+   {
+    "player": "Jahmyr Gibbs",
+    "pos": "RB",
+    "status": "Questionable",
+    "detail": "Ankle",
+    "date": "2027-01-01"
+   },
+   {
+    "player": "Larry Borom",
+    "pos": "OT",
+    "status": "Questionable",
+    "detail": "Ankle",
+    "date": "2027-01-02"
+   },
+   {
+    "player": "Sione Vaki",
+    "pos": "RB",
+    "status": "Questionable",
+    "detail": "Ribs",
+    "date": "2027-01-01"
+   }
+  ],
+  "KC": [
+   {
+    "player": "Bryson Eason",
+    "pos": "DT",
+    "status": "Out",
+    "detail": "Personal",
+    "date": "2027-01-02"
+   },
+   {
+    "player": "Felix Anudike-Uzomah",
+    "pos": "DE",
+    "status": "Out",
+    "detail": "Elbow",
+    "date": "2027-01-01"
+   },
+   {
+    "player": "Harrison Butker",
+    "pos": "PK",
+    "status": "Out",
+    "detail": "Personal",
+    "date": "2027-01-01"
+   },
+   {
+    "player": "Jadon Canady",
+    "pos": "CB",
+    "status": "Out",
+    "detail": "Shoulder",
+    "date": "2027-01-01"
+   },
+   {
+    "player": "Xavier Worthy",
+    "pos": "WR",
+    "status": "Out",
+    "detail": "Shoulder",
+    "date": "2027-01-01"
+   },
+   {
+    "player": "Omarr Norman-Lott",
+    "pos": "DT",
+    "status": "Injured Reserve",
+    "detail": "Knee",
+    "date": "2027-01-02"
+   },
+   {
+    "player": "Tyquan Thornton",
+    "pos": "WR",
+    "status": "Injured Reserve",
+    "detail": "Ankle",
+    "date": "2026-12-30"
+   },
+   {
+    "player": "L'Jarius Sneed",
+    "pos": "CB",
+    "status": "Questionable",
+    "detail": "Knee",
+    "date": "2026-12-29"
+   },
+   {
+    "player": "R Mason Thomas",
+    "pos": "DE",
+    "status": "Questionable",
+    "detail": "Ankle",
+    "date": "2026-12-31"
+   }
+  ]
+ },
+ "odds_moves": [
+  {
+   "team": "CIN",
+   "from": "+1500",
+   "to": "+1400",
+   "shortened": true,
+   "since": "2026-12-28"
+  },
+  {
+   "team": "DET",
+   "from": "+1600",
+   "to": "+1500",
+   "shortened": true,
+   "since": "2026-12-28"
+  },
+  {
+   "team": "KC",
+   "from": "+1200",
+   "to": "+1050",
+   "shortened": true,
+   "since": "2026-12-27"
+  }
+ ],
+ "spreads": [
+  {
+   "team": "DET",
+   "opp": "CHI",
+   "home": false,
+   "kickoff": "2027-01-03T21:25Z",
+   "line": 6.0,
+   "open": 1.5,
+   "prev": 5.5,
+   "prev_since": "2027-01-02"
+  },
+  {
+   "team": "KC",
+   "opp": "LAC",
+   "home": false,
+   "kickoff": "2027-01-03T01:00Z",
+   "line": -7.0,
+   "open": 1.5,
+   "prev": -7.5,
+   "prev_since": "2027-01-01"
+  }
+ ],
+ "gossip": {
+  "text": "Andy, good news: Jahmyr Gibbs will play Sunday in Chicago. Now the bad news: nobody cares. Yesterday I blamed his ankle for Detroit being a six-point underdog, and then he was cleared and the line stayed right there at six. So much for my theory. My new one is that the market has noticed who's covering receivers, because starting safeties Brian Branch and Kerby Joseph are both ruled out with the NFC North on the line. That's a 12-3 team going into Soldier Field with the back door off its hinges. I think the Bears win, and I think Andy's 65% against Steve is the softest number on this page.\n\nSteve, stop smirking, because your Chiefs play the Chargers today without their kicker. Harrison Butker is out for personal reasons, and the spread has slipped from 7.5 to 7. I'd connect those two, though you've just seen my record on that sort of thing. Kansas City should still win comfortably, and at +1050 they have the shortest title odds any of you can claim. But if this comes down to a late field goal, I want a camera on Steve and Rob, clutching each other like shipwreck survivors.\n\nRob has rocketed from 45% to 46% against Darren, so alert the parade committee. Darren, meanwhile, has a division title, a bye from worrying until next week, and Donte Whitner already pumping the brakes on his Bengals. I wouldn't. Burrow scares me more than anyone in this pool, and I'd take Darren's side of that bet before breakfast.",
+  "written": "2027-01-02T06:16:08-07:00",
+  "based_on": 21
+ }
+}
